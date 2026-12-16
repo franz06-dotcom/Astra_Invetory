@@ -10,7 +10,8 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 COPY rxconfig.py ./
 COPY astra ./astra
-COPY assets ./assets
-COPY reflex.lock ./reflex.lock
+COPY astra-logo.svg ./assets/astra-logo.svg
+COPY elc-004.svg elc-010.svg elc-015.svg elc-021.svg fst-012.svg fst-020.svg fst-031.svg plb-008.svg plb-015.svg plb-022.svg plb-030.svg pnt-003.svg pnt-009.svg pnt-014.svg tls-001.svg tls-002.svg tls-005.svg tls-008.svg tls-011.svg ./assets/products/
+COPY package.json package-lock.json ./reflex.lock/
 EXPOSE 10000
 CMD ["sh", "-ec", "export REFLEX_API_URL=\"$RENDER_EXTERNAL_URL\" REFLEX_DEPLOY_URL=\"$RENDER_EXTERNAL_URL\"; exec python -m reflex run --env prod --backend-host 0.0.0.0 --frontend-port \"${PORT:-10000}\""]
