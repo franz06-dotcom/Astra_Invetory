@@ -1,0 +1,7 @@
+reflex==0.11.0
+supabase==2.34.1
+httpx
+# This PC's App Control blocks Granian, Reflex's default server; uvicorn is used instead.
+uvicorn
+wsproto
+gunicorn

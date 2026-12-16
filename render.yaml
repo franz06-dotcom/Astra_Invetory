@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: astra-inventory
+    runtime: docker
+    plan: free
+    healthCheckPath: /ping
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
