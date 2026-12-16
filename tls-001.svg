@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fff4e0"/><stop offset="1" stop-color="#ffe2b3"/></radialGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd6de"/><stop offset="0.5" stop-color="#8f9aa6"/><stop offset="1" stop-color="#5d6772"/></linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="0.5" stop-color="#aab4bf"/><stop offset="1" stop-color="#6c7682"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#9a5f2c"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<ellipse cx="200" cy="262" rx="130" ry="12" fill="#000" opacity="0.08"/>
+
+<g transform="rotate(-30 200 160)">
+  <rect x="188" y="110" width="24" height="150" rx="10" fill="url(#wood)"/>
+  <rect x="188" y="200" width="24" height="58" rx="10" fill="#2f3b4a"/>
+  <path d="M130 88 h120 v38 h-120 z" fill="url(#steel)"/>
+  <path d="M250 88 c40 0 62 18 70 44 c-20 -12 -40 -14 -70 -6 z" fill="url(#steel)"/>
+  <rect x="112" y="84" width="28" height="46" rx="6" fill="#5d6772"/>
+</g>
+</svg>

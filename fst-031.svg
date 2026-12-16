@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#eef2f7"/><stop offset="1" stop-color="#d9e1ec"/></radialGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd6de"/><stop offset="0.5" stop-color="#8f9aa6"/><stop offset="1" stop-color="#5d6772"/></linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="0.5" stop-color="#aab4bf"/><stop offset="1" stop-color="#6c7682"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#9a5f2c"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<ellipse cx="200" cy="262" rx="130" ry="12" fill="#000" opacity="0.08"/>
+
+<g transform="rotate(-15 200 160)">
+  <rect x="120" y="148" width="180" height="22" fill="url(#steel)"/>
+<path d="M124 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M132 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M140 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M148 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M156 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M164 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M172 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M180 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M188 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M196 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M204 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M212 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M220 148 l6 22" stroke="#5d6772" stroke-width="2"/><path d="M228 148 l6 22" stroke="#5d6772" stroke-width="2"/>
+  <rect x="170" y="138" width="110" height="42" rx="4" fill="#b8c1cb"/>
+  <rect x="200" y="138" width="4" height="42" fill="#6c7682"/>
+  <rect x="300" y="136" width="20" height="46" rx="3" fill="#5d6772"/>
+  <rect x="150" y="134" width="16" height="50" rx="3" fill="#8f9aa6"/>
+</g>
+</svg>

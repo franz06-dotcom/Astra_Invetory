@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#eef2f7"/><stop offset="1" stop-color="#d9e1ec"/></radialGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd6de"/><stop offset="0.5" stop-color="#8f9aa6"/><stop offset="1" stop-color="#5d6772"/></linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="0.5" stop-color="#aab4bf"/><stop offset="1" stop-color="#6c7682"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98a4b"/><stop offset="1" stop-color="#9a5f2c"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<ellipse cx="200" cy="262" rx="130" ry="12" fill="#000" opacity="0.08"/>
+<g transform="translate(150 160) rotate(-15)">
+  <path d="M-8 -60 h16 v100 l-8 26 l-8 -26 z" fill="url(#steel)"/>
+  <path d="M-9 -50 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -40 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -30 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 0 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 30 l18 6" stroke="#5d6772" stroke-width="3"/>
+  <ellipse cx="0" cy="-62" rx="20" ry="7" fill="#b8c1cb"/>
+  <path d="M-8 -62 h16 M0 -68 v12" stroke="#5d6772" stroke-width="3"/>
+</g><g transform="translate(205 160) rotate(0)">
+  <path d="M-8 -60 h16 v100 l-8 26 l-8 -26 z" fill="url(#steel)"/>
+  <path d="M-9 -50 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -40 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -30 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 0 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 30 l18 6" stroke="#5d6772" stroke-width="3"/>
+  <ellipse cx="0" cy="-62" rx="20" ry="7" fill="#b8c1cb"/>
+  <path d="M-8 -62 h16 M0 -68 v12" stroke="#5d6772" stroke-width="3"/>
+</g><g transform="translate(260 160) rotate(15)">
+  <path d="M-8 -60 h16 v100 l-8 26 l-8 -26 z" fill="url(#steel)"/>
+  <path d="M-9 -50 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -40 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -30 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 -10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 0 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 10 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 20 l18 6" stroke="#5d6772" stroke-width="3"/><path d="M-9 30 l18 6" stroke="#5d6772" stroke-width="3"/>
+  <ellipse cx="0" cy="-62" rx="20" ry="7" fill="#b8c1cb"/>
+  <path d="M-8 -62 h16 M0 -68 v12" stroke="#5d6772" stroke-width="3"/>
+</g>
+</svg>
